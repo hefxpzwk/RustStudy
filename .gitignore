@@ -1,0 +1,14 @@
+# Rust build artifacts
+/target/
+**/target/
+
+# Local OMX runtime state
+.omx/
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
